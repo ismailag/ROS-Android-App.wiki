@@ -1,5 +1,5 @@
 Welcome to the ROS-Android-App wiki!
-To try this App you have to run the server file on the robot computer , therefore you have to install on the robot side :
+To try this App you have to run the server file on the robot side , therefore you have to install on the robot side :
 * ROS Bridge  
 `sudo apt-get install ros-<rosdistro>-rosbridge-server`
 * Node js <br> 
