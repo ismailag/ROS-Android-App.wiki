@@ -9,7 +9,7 @@ To try this App you have to run the server file on the robot side , therefore yo
 * Socket.io version 0.9.16 <br>
 (the app is incompatible with newer versions ) <br>
 ```sudo apt-get install npm``` <br>
-`npm uninstall socket.io@0.9.16` <br>
+`npm install socket.io@0.9.16` <br>
 
 Now to run the server file you should : <br>
 * Run roscore <br>
